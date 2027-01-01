@@ -1,0 +1,11 @@
+{
+  "version": "0.7.2",
+  "program_zip": "builds/p_0.7.2.bin",
+  "enc": "aesgcm-bk",
+  "sha256": "a29536f778e3c7147b3237d29944da71eee91ebf5e165de3009d6079796e26fa",
+  "size": 95040854,
+  "notes_enc": "Kdb19xXgMiGNd+7xiCm4LidVvddG9SVBTrYycGbtzze7boqEDN+JN+J2lhuT7nmsBOSMHYjJdBlVfqoKjdpnyaauDFqP3RQXKMU1F8GhScpdy7qb+ZJ5sb0ZkAvDlu5M+9+1vdHr4V71R6nANBIbvbt5H210IYEPQ2phZSg8rI8mn5GyYJK7cRqFzuzro1mQgYnbh1sBzeLOmk9JsVgqnquf0o0m0xDASTBFvWvvgaXxcuznhiPLs9/ZRrB1OjJ1lB+SfyhvFHkKLcwIR5ddgIWRtGhZKNzUZnyZlOM=",
+  "scenarios_zip": "",
+  "scenarios_sha256": "",
+  "sig": "R+arK23qmgHzR+Mwy84e1wn1s5L7oOCfRZWSR0yuIPujwRGEmV6aGd4hfNwmmg8Qcq7p7LlYghaZt4LL3ClMCQ=="
+}
